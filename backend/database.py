@@ -11,7 +11,7 @@ def init_db():
             content TEXT,
             harm_index INTEGER,
             explanation TEXT
-        )
+        ) 
     """)
     conn.commit()
     conn.close()

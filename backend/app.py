@@ -10,7 +10,7 @@ CORS(app)
 init_db()
 
 @app.route("/analyze", methods=["POST"])
-def analyze():
+def analyze(): 
     data = request.json
     text = data.get("content", "")
 

@@ -13,7 +13,7 @@ def analyze_text(text):
     text_lower = text.lower()
     harmful_hits = [w for w in HARMFUL_KEYWORDS if w in text_lower]
 
-    # Boost negativity if harmful intent exists
+    # Boost negativity if harmful intent exists 
     if harmful_hits and sentiment >= 0:
         sentiment = -0.6
 

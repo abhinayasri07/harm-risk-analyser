@@ -12,7 +12,7 @@ def calculate_harm_index(nlp_result):
             f"Contains harmful actions: {', '.join(nlp_result['harmful_keywords'])}"
         )
 
-    if score > 10:
+    if score > 10: 
         score = 10
 
     return score, explanation
